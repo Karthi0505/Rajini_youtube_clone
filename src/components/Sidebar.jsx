@@ -6,7 +6,7 @@ function SideBar() {
     <div className="SideBar-Stack">
       {categories.map((category) => (
         <button>
-          <span>{category.icon}</span>
+          <span>{category.icon}</span>asdfghvbnvcbnvbnbn
           <span>{category.name}</span>
         </button>
       ))}
